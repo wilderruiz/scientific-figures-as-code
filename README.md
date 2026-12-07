@@ -20,7 +20,7 @@
 
 > **Preview note:** The SVG export includes XHTML inside an SVG `foreignObject`. Some GitHub previewers or image-processing tools may not display it correctly; use the **live HTML demo** for the most reliable visual and export experience. Export buttons are present in the released source, but individual export formats have not yet been validated across browsers.
 
-> **Project status — early public release:** The published Figure 4 source, vector output, live interactive showcase and case-study guide are available now. Further reusable templates and tutorials are planned. This is not yet a ready-to-install library or one-click figure generator.
+> **Project status — early public release:** The published Figure 4 source, vector output, live interactive showcase, case-study guide and licensing information are available now. Further reusable templates and tutorials are planned. This is not yet a ready-to-install library or one-click figure generator.
 
 ## Why scientific figures as code?
 
@@ -51,7 +51,7 @@ The figure illustrates how experimental evidence, RNA sequencing, toxicogenomic 
 
 Wilder Ruiz is credited in the paper for **Writing – original draft** and is among the authors designated as equal contributors. The published CRediT statement does not separately assign authorship of Figure 4's code.
 
-**Explore it:** [Open the live Figure 4 with export controls](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html), [inspect the unchanged HTML source](case-studies/nano-immuno-safety/figure4-publication.html), [view the original SVG export](case-studies/nano-immuno-safety/figure4-publication.svg), or [read the case-study guide](case-studies/nano-immuno-safety/README.md). Source-code reuse terms are still being finalised.
+**Explore it:** [Open the live Figure 4 with export controls](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html), [inspect the unchanged HTML source](case-studies/nano-immuno-safety/figure4-publication.html), [view the original SVG export](case-studies/nano-immuno-safety/figure4-publication.svg), or [read the case-study guide](case-studies/nano-immuno-safety/README.md). Original software components are licensed under [MIT](LICENSE); published Figure 4 content remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing and attribution](LICENSING.md).
 
 ## The workflow
 
@@ -112,7 +112,11 @@ The first case study is the published Figure 4. The project can expand beyond bi
 
 ## Licensing and attribution
 
-This README is an introduction, **not a grant of permission to reuse all future source files**. Code and artwork licences will be specified when the relevant files are released. The associated review article is published open access under **CC BY 4.0**; reuse of its contents requires attribution and compliance with the licence.
+**Reusable software:** Original implementation code in this repository is available under the [MIT License](LICENSE) (© 2026 Wilder Ruiz). You may use and modify the code while preserving the required copyright and licence notice.
+
+**Published figure and scientific content:** Figure 4 is part of a co-authored open-access review published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse of its artwork or scientific content requires appropriate attribution to the article and its authors, the licence link and an indication of changes.
+
+**Please read [LICENSING.md](LICENSING.md)** for the scope of each licence and a ready-to-use figure attribution.
 
 ## Project creator
 
