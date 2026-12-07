@@ -44,7 +44,7 @@ The paper identifies Wilder Ruiz as an **equal contributor** and assigns the CRe
 
 The published article is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); when sharing the published figure, credit the article and its authors, link the licence, and indicate any modifications.
 
-**Source-code licensing is still being finalised.** Public visibility alone does not grant a separate open-source software licence. Please check back for explicit source-code reuse terms before redistributing modified copies.
+**Licensing for researchers:** The original software implementation is provided under the repository's [MIT License](../../LICENSE); the scientific artwork and content of the published Figure 4 are subject to the article's [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) terms. See [Licensing and attribution](../../LICENSING.md) for scope, reuse instructions and a ready-to-use citation. Preserving the MIT notice does not replace the requirement to credit the published article if you adapt its scientific content.
 
 ## Why share the source?
 
