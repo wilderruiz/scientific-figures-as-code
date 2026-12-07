@@ -6,7 +6,7 @@
 
 **The principle:** *Imagine it. Describe it. Code it. Verify it. Publish it.*
 
-> **Project status — early public release:** This repository currently contains the project introduction. Working examples, source files, tutorials, and the published Figure 4 case study will be added in subsequent commits. This is not yet a ready-to-install library or one-click figure generator.
+> **Project status — early public release:** The published Figure 4 HTML source and case-study guide are now available below. More examples and tutorials are planned. This is not yet a ready-to-install library or one-click figure generator.
 
 ## Why scientific figures as code?
 
@@ -37,7 +37,7 @@ The figure illustrates how experimental evidence, RNA sequencing, toxicogenomic 
 
 Wilder Ruiz is credited in the paper for **Writing – original draft** and is among the authors designated as equal contributors. The published CRediT statement does not separately assign authorship of Figure 4's code.
 
-**Coming soon:** A curated, standalone release of the Figure 4 HTML implementation and vector output, with version history, instructions and appropriate publication attribution. Publication of the source will follow a review of applicable reuse rights and any third-party assets.
+**Now available:** [Explore the Figure 4 case study and its original HTML source](case-studies/nano-immuno-safety/README.md). The source is published unchanged from the development workspace. A separate downloadable vector-illustration showcase and additional tutorials are planned. Source-code reuse terms are still being finalised.
 
 ## The workflow
 
@@ -85,7 +85,7 @@ If any relationship is ambiguous, flag it for researcher review.
 - **Guides:** AI prompts, figure design, validation, exporting and troubleshooting.
 - **Reproducibility notes:** Source files, tools used, version history, and limitations.
 
-The first planned case study is Figure 4. The project can later expand beyond biomedical workflows to other scientific fields, provided examples are accurate, appropriately credited and legally shareable.
+The first case study is the published Figure 4. The project can expand beyond biomedical workflows to other scientific fields, provided examples are accurate, appropriately credited and legally shareable.
 
 ## A note on responsible AI and open science
 
