@@ -14,13 +14,13 @@ This conceptual workflow connects three stages of nano-immuno safety evaluation:
 
 An iterative feedback loop links model validation, experimental refinement and model retraining. The figure is a **conceptual synthesis**, not a claim that one computational system has experimentally validated every stage.
 
-## Development history: a researcher-led initiative
+## Development history: from R to HTML/SVG
 
-**Figure 4's programmatic development was initiated by Wilder Ruiz.** According to Ruiz's account, his collaborator Cécilia requested a figure for the research manuscript, not source code or a software tool. Rather than producing a conventional static illustration, he began constructing it in **R** and iteratively developed the result into a standalone **HTML5/CSS/SVG/JavaScript** figure with user-accessible export controls.
+The initial task was to create a scientific figure for a research manuscript, not to build a software tool. The illustration was first developed programmatically in **R**, then refined through successive iterations into a standalone **HTML5, CSS, SVG and JavaScript** document with editable elements and built-in export controls.
 
-Ruiz independently told Cécilia he would subsequently make the code public. This repository is the result of that commitment. The original workspace retains an R figure specification (`figure_pipeline/R/01_figure4_spec.R`) and successive HTML iterations culminating in the published v6 implementation. These project files document the technical evolution; the account of who initiated the work and what was requested comes from Ruiz.
+The decision to publish the source code was an additional initiative intended to share the workflow with the research community. The development workspace contains an R figure specification (`figure_pipeline/R/01_figure4_spec.R`) and successive HTML versions leading to the released v6 implementation. These files provide a technical record of the R-to-HTML evolution.
 
-This documents the **software implementation**, without claiming sole authorship of the paper's co-authored scientific content or changing the published CRediT roles.
+This case study documents **how the figure was implemented**, without asserting sole authorship of the paper's scientific content or changing its published authorship and CRediT roles.
 
 ## Source and provenance
 
