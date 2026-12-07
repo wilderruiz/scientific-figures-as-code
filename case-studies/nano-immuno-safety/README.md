@@ -2,7 +2,7 @@
 
 **Case study:** An editable, code-built scientific illustration from a peer-reviewed, open-access research article.
 
-**[Open the original HTML source](figure4-publication.html)** · **[Read the publication](https://doi.org/10.1016/j.mtbio.2026.103854)**
+**[▶ View the live interactive figure](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html)** · **[Inspect the HTML source](figure4-publication.html)** · **[Open the original SVG export](figure4-publication.svg)** · **[Read the publication](https://doi.org/10.1016/j.mtbio.2026.103854)**
 
 ## What is this figure?
 
@@ -17,7 +17,8 @@ An iterative feedback loop links model validation, experimental refinement and m
 ## Source and provenance
 
 - **Published figure:** Figure 4, page 12, of the article linked below.
-- **Source file:** `figure4-publication.html`.
+- **Source file:** [`figure4-publication.html`](figure4-publication.html).
+- **Vector output:** [`figure4-publication.svg`](figure4-publication.svg), an unchanged copy of the original v6 SVG export. This SVG uses an embedded XHTML `foreignObject`, which may not display in all SVG previewers; the interactive HTML is the recommended showcase.
 - **Release method:** This file is an **unchanged copy** of `data/revision_project/figure_pipeline_html/Figure4_mockup_v6_publication_clean.html` in the maintainer's original private development workspace.
 - **Implementation:** Standalone HTML5 with embedded CSS, SVG and JavaScript.
 - **External dependencies:** None found during source inspection; no build process or package installation is needed to open the HTML.
@@ -27,7 +28,7 @@ The paper describes initial AI assistance for refining and validating R code dur
 
 ## Open and experiment
 
-1. Download `figure4-publication.html` from GitHub (select **Raw**, then save the file).
+1. [Open the live Figure 4](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html) to try the browser-rendered illustration and its export buttons. Download `figure4-publication.html` from GitHub (select **Raw**, then save the file) to experiment locally.
 2. Open the downloaded `.html` file in a modern desktop browser.
 3. Study the HTML, CSS, SVG and JavaScript in a code editor.
 4. Change a label, colour, shape or workflow component; save and refresh the browser to inspect the result.
