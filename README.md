@@ -2,9 +2,9 @@
 
 **From scientific ideas to editable, publication-ready illustrations — with AI-assisted HTML, CSS, SVG and JavaScript.**
 
-**The idea:** A researcher should be able to describe a scientific concept, work with an AI coding assistant to turn it into a visual design, refine every element, and export an illustration without being locked into a proprietary drawing tool or a flattened AI-generated image.
+**The idea:** A researcher can bring a rough sketch and this repository's existing HTML figure to an AI coding assistant, then ask it to adapt the **illustration**—boxes, arrows, SVG icons, labels and layout—while keeping the **already-built SVG, PNG and PDF export system unchanged**. The result stays editable as code.
 
-**The principle:** *Imagine it. Describe it. Code it. Verify it. Publish it.*
+**The principle:** *Bring your sketch. Adapt the figure with AI. Keep the exporter. Verify the science. Publish.*
 
 ### Explore the live example
 
@@ -20,7 +20,7 @@
 
 > **Preview note:** The SVG export includes XHTML inside an SVG `foreignObject`. Some GitHub previewers or image-processing tools may not display it correctly; use the **live HTML demo** for the most reliable visual and export experience. Export buttons are present in the released source, but individual export formats have not yet been validated across browsers.
 
-> **Project status — early public release:** The published Figure 4 source, vector output, live interactive showcase, case-study guide and licensing information are available now. Further reusable templates and tutorials are planned. This is not yet a ready-to-install library or one-click figure generator.
+> **Project status — early public release:** The published Figure 4 source, vector output, live interactive showcase, case-study guide and licensing information are available now. Additional examples and templates are planned; the [sketch-to-figure adaptation tutorial](docs/adapt-your-sketch-with-ai.md) is now available. This is not yet a ready-to-install library or one-click figure generator.
 
 ## Why scientific figures as code?
 
@@ -59,44 +59,57 @@ Making the source code publicly available was a separate initiative, intended to
 
 **Explore it:** [Open the live Figure 4 with export controls](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html), [inspect the unchanged HTML source](case-studies/nano-immuno-safety/figure4-publication.html), [view the original SVG export](case-studies/nano-immuno-safety/figure4-publication.svg), or [read the case-study guide](case-studies/nano-immuno-safety/README.md). Original software components are licensed under [MIT](LICENSE); published Figure 4 content remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing and attribution](LICENSING.md).
 
-## The workflow
+## How to adapt your own scientific sketch
+
+**You do not have to build a new figure system.** The [existing Figure 4 HTML file](case-studies/nano-immuno-safety/figure4-publication.html) already contains reusable boxes, arrows, connectors, editable SVG shapes and icons, layouts **and three export controls**. Start from that implementation and change only what the scientific sketch needs.
 
 ```text
-Scientific question or mechanism
-             ↓
-Researcher-defined visual specification
-             ↓
-AI-assisted HTML / CSS / SVG / JavaScript
-             ↓
-Scientific review + layout refinement
-             ↓
-Browser rendering and export
-             ↓
-Editable, version-controlled research figure
+Your scientific sketch or validated description
+                    +
+Existing figure4-publication.html (with exporter)
+                    ↓
+     Give both to an AI coding assistant
+                    ↓
+  Adapt labels, SVG icons, arrows and layout
+                    ↓
+   Keep the original export code UNCHANGED
+                    ↓
+    Open the revised HTML in a browser
+                    ↓
+      Scientifically review the diagram
+                    ↓
+  Export using existing SVG / PNG / PDF buttons
+                    ↓
+   Inspect exports before using in a paper
 ```
 
-The workflow is **human-guided**: an AI coding assistant can propose the implementation, but the researcher decides what each arrow, label, comparison and visual metaphor means.
+**Do not ask AI to create new export controls.** The source already includes the **SVG (vector)**, **PNG (600 dpi)** and **PDF (vector)** buttons and their underlying JavaScript. Instruct AI to preserve the toolbar, `id="figure"`, the existing `exportSVG()` and `exportPNG()` implementations, associated export helpers, and `window.print()` unchanged. Adapt only the illustration's HTML/CSS/SVG content and necessary layout styling.
 
-### A starting prompt
+### Ready-to-use AI prompt
 
-You can begin with a request like this to an AI coding assistant:
+Provide **both the original HTML source and your sketch** to an AI coding assistant:
 
 ```text
-Create a self-contained HTML document containing an editable SVG
-scientific workflow diagram for [my research question].
+Use the attached figure4-publication.html as a working template.
+Adapt its scientific illustration to match my attached sketch.
 
-Represent the following stages and relationships:
-[provide validated scientific steps, labels and connections].
+You may change the figure's labels, boxes, arrows, native SVG icons,
+scientific components, colours and layout.
 
-Use clear typography, accessible contrast and consistent spacing.
-Keep text and shapes as editable vector elements, not flattened images.
-Include a short figure caption and an SVG export option.
+DO NOT modify, recreate or replace the existing SVG, PNG or PDF
+export buttons, JavaScript exporter functions, print functionality
+or the main id="figure" container. Keep the export system intact.
 
-Do not invent scientific mechanisms or data.
-If any relationship is ambiguous, flag it for researcher review.
+Keep text and graphics editable as HTML/CSS/SVG, not as an image.
+Do not invent scientific mechanisms, measurements or connections.
+Flag anything scientifically ambiguous for my review.
+
+Return the complete adapted HTML file and explain what changed.
 ```
 
-**Before publication:** Check every label, pathway, arrow direction, unit, claim, input dataset and citation; compare the exported image with the source; and verify the target journal's size, resolution, font and licensing requirements.
+**[Read the full sketch-to-figure tutorial](docs/adapt-your-sketch-with-ai.md)** for download instructions, a more detailed reusable prompt, notes on what must remain unchanged, and an export checklist.
+
+**Important:** Keeping the exporter code unchanged avoids rebuilding it, but does not guarantee export compatibility after major layout changes. Open the revised figure and test all three outputs. Verify scientific accuracy, clipping, fonts, dimensions and journal specifications before publication.
 
 ## What this repository will contain
 
