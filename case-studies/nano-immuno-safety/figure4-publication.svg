@@ -1,0 +1,414 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1084" viewBox="0 0 1420 1084"><rect width="100%" height="100%" fill="#fff"/><foreignObject x="0" y="0" width="1420" height="1084"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1420px;height:1084px;background:#fff"><style>:root { --ink: #183153; --muted: #667487; --line: #aebdca; --paper: #fff; --page: #eaf0f5; --blue: #4c79a8; --cyan: #3e97b7; --teal: #39a78f; --purple: #7862ad; --orange: #eea43b; --coral: #de6c50; --green: #75a76d; --softblue: #edf6fb; --softgreen: #eef7ec; --softorange: #fff5e7; --softpurple: #f3effb; }
+* { box-sizing: border-box; }
+html, body { margin: 0px; background: var(--page); font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); }
+body { padding: 18px; }
+.toolbar { position: sticky; top: 10px; z-index: 20; width: 1420px; margin: 0px auto 10px; display: flex; justify-content: flex-end; pointer-events: none; }
+.toolbar-inner { pointer-events: auto; background: rgb(24, 49, 83); color: rgb(255, 255, 255); padding: 7px; border-radius: 10px; display: flex; gap: 7px; align-items: center; box-shadow: rgba(0, 0, 0, 0.18) 0px 5px 18px; }
+.toolbar span { font-size: 11px; opacity: 0.75; margin: 0px 6px; }
+.toolbar button { border: 0px; background: rgb(255, 255, 255); color: rgb(24, 49, 83); font-weight: 800; border-radius: 7px; padding: 7px 11px; cursor: pointer; }
+.figure { width: 1420px; margin: 0px auto; background: rgb(255, 255, 255); padding: 26px 30px 22px; box-shadow: rgba(24, 49, 83, 0.08) 0px 10px 28px; }
+.title { text-align: center; font-size: 31px; font-weight: 850; margin: 0px; line-height: 1.12; }
+.subtitle { text-align: center; color: var(--muted); font-size: 15px; margin: 6px 0px 18px; }
+.phase-band { display: grid; grid-template-columns: 31% 40% 29%; column-gap: 8px; height: 46px; margin: 0px 0px 10px; overflow: visible; background: rgb(255, 255, 255); font-size: 18px; font-weight: 850; letter-spacing: 0.1px; }
+.phase-band > div { position: relative; display: flex; align-items: center; justify-content: center; height: 46px; color: rgb(255, 255, 255); text-align: center; line-height: 1; padding: 0px 30px; filter: drop-shadow(rgba(24, 49, 83, 0.1) 0px 1px 1px); }
+.phase-a { background: rgb(95, 159, 194); clip-path: polygon(0px 0px, calc(100% - 22px) 0px, 100% 50%, calc(100% - 22px) 100%, 0px 100%); border-radius: 9px 0px 0px 9px; }
+.phase-b { background: rgb(76, 121, 168); clip-path: polygon(0px 0px, calc(100% - 22px) 0px, 100% 50%, calc(100% - 22px) 100%, 0px 100%, 22px 50%); }
+.phase-c { background: rgb(111, 157, 120); clip-path: polygon(0px 0px, 100% 0px, 100% 100%, 0px 100%, 22px 50%); border-radius: 0px 9px 9px 0px; }
+.story { display: grid; grid-template-columns: 31% 40% 29%; gap: 12px; min-height: 700px; position: relative; }
+.zone { position: relative; border: 1px solid rgb(216, 226, 234); border-radius: 18px; overflow: hidden; }
+.zone-a { background: rgb(247, 250, 252); }
+.zone-b { background: rgb(250, 251, 253); }
+.zone-c { background: rgb(248, 251, 247); }
+.zone-title { font-size: 18px; font-weight: 850; margin: 16px 18px 10px; }
+.section-note { font-size: 12px; color: var(--muted); }
+.label { font-size: 13.5px; font-weight: 800; fill: rgb(24, 49, 83); }
+.small { font-size: 11.2px; fill: rgb(82, 102, 123); }
+.tiny { font-size: 10.2px; fill: rgb(86, 107, 128); }
+.stroke { stroke: rgb(89, 112, 138); stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.thin { stroke: rgb(157, 176, 193); stroke-width: 1.2; fill: none; }
+.arrow { stroke: rgb(85, 112, 135); stroke-width: 2.2; fill: none; marker-end: url("#arrow"); }
+.arrow-green { stroke: rgb(111, 157, 120); stroke-width: 2.2; fill: none; marker-end: url("#arrowGreen"); }
+.arrow-blue { stroke: rgb(76, 121, 168); stroke-width: 2.2; fill: none; marker-end: url("#arrowBlue"); }
+.zone-a svg [fill="#de6c50"], .zone-a svg [fill="#eea43b"], .zone-a svg [fill="#7862ad"] { fill: rgb(111, 155, 184); }
+.zone-a svg [stroke="#de6c50"], .zone-a svg [stroke="#eea43b"], .zone-a svg [stroke="#7862ad"] { stroke: rgb(95, 137, 168); }
+.zone-b svg [fill="#eea43b"], .zone-b svg [fill="#7862ad"], .zone-b svg [fill="#de6c50"] { fill: rgb(111, 157, 120); }
+.zone-b svg [stroke="#eea43b"], .zone-b svg [stroke="#7862ad"], .zone-b svg [stroke="#de6c50"] { stroke: rgb(111, 157, 120); }
+.svg-wrap { width: 100%; height: 590px; display: block; }
+.data-strip { position: absolute; left: 33%; right: 30%; top: 50px; height: 145px; z-index: 3; pointer-events: none; }
+.feedback { margin-top: 10px; }
+.feedback-loop-svg { display: block; width: 100%; height: auto; }
+.footer { text-align: center; font-size: 14px; color: rgb(105, 120, 138); font-style: italic; margin-top: 10px; }
+.zone > .svg-wrap { display: none; }
+.asset-panel { min-height: 640px; padding: 0px 18px 14px; display: flex; flex-direction: column; gap: 10px; }
+.asset-section { background: rgb(255, 255, 255); border: 1px solid rgb(185, 202, 215); border-radius: 10px; padding: 11px 12px; }
+.workflow-section, .transcriptomic-section { position: relative; }
+.origin-stage { position: relative; background: rgb(243, 247, 249); border: 1px solid rgb(197, 211, 220); border-radius: 10px; padding: 10px 12px 12px; }
+.flow-chevron-svg { position: absolute; z-index: 3; left: 50%; bottom: -11px; width: 24px; height: 12px; transform: translateX(-50%); pointer-events: none; overflow: visible; }
+.asset-heading { font-size: 13.5px; font-weight: 800; color: rgb(24, 49, 83); margin: 0px 0px 8px; }
+.asset-label { font-size: 13.5px; font-weight: 750; line-height: 1.18; color: rgb(24, 49, 83); text-align: center; min-height: 28px; display: grid; place-items: start center; }
+.asset-note { font-size: 12.9px; line-height: 1.2; color: rgb(86, 107, 128); text-align: center; min-height: 25px; display: grid; place-items: start center; }
+.asset-img { display: block; width: 100%; height: 88px; object-fit: contain; }
+.asset-grid-2, .asset-grid-3, .asset-grid-4 { display: grid; align-items: start; gap: 10px; }
+.asset-grid-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+.asset-grid-3 { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+.asset-grid-4 { grid-template-columns: repeat(4, minmax(0px, 1fr)); }
+.asset-item { display: grid; grid-template-rows: 88px 30px 25px; align-items: start; min-width: 0px; }
+.asset-item + .asset-item { border-left: 1px solid rgb(215, 225, 231); padding-left: 10px; }
+.asset-output { background: rgb(237, 246, 251); border: 1px solid rgb(156, 191, 214); border-radius: 9px; padding: 9px 12px; text-align: center; }
+.data-layer-stage { position: relative; background: rgb(243, 247, 249); border: 1px solid rgb(197, 211, 220); border-radius: 10px; padding: 10px 12px 12px; }
+.harmonization-step { position: relative; }
+.data-layer-stage .asset-section { display: grid; place-items: center; min-height: 54px; padding-top: 6px; padding-bottom: 6px; }
+.data-layer-stage .asset-label { min-height: 0px; place-items: center; align-self: center; }
+.asset-output strong { display: block; font-size: 13.5px; margin-bottom: 4px; }
+.asset-output span { font-size: 13.5px; color: rgb(86, 107, 128); }
+.asset-flow { display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr; align-items: center; gap: 5px; }
+.asset-flow .step { background: rgb(255, 255, 255); border: 1px solid rgb(159, 184, 203); border-radius: 8px; padding: 12px 5px; text-align: center; font-size: 11px; color: rgb(24, 49, 83); }
+.asset-flow .flow-arrow { text-align: center; color: rgb(76, 121, 168); font-weight: 800; }
+.ai-asset { width: 100%; height: 214px; object-fit: contain; display: block; }
+.feature-generation-section { position: relative; flex: 1 1 0%; display: flex; flex-direction: column; min-height: 0px; }
+.feature-generation-section .ai-asset { flex: 1 1 0%; height: auto; min-height: 214px; }
+.context-asset, .decision-asset { display: block; width: 100%; height: 88px; object-fit: contain; }
+.context-labels, .decision-labels { display: grid; align-items: start; gap: 10px; }
+.context-labels { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+.decision-labels { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+.context-labels > div, .decision-labels > div { display: grid; grid-template-rows: 32px 24px; align-items: start; }
+.decision-labels .asset-label { min-height: 32px; }
+.transcriptomic-section { padding: 12px 14px 14px; }
+.transcriptomic-graphics { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); align-items: center; height: 92px; }
+.transcriptomic-graphic { display: block; width: 100%; height: 92px; object-fit: contain; }
+.transcriptomic-section .context-labels { margin-top: 2px; }
+.transcriptomic-section .asset-note { min-height: 24px; }
+.zone-a .asset-panel { padding-bottom: 18px; }
+.zone-c { display: flex; flex-direction: column; }
+.zone-c .zone-title { flex: 0 0 auto; }
+.zone-c .asset-panel { flex: 1 1 0%; min-height: 0px; display: grid; grid-template-rows: minmax(125px, 0fr) minmax(185px, 1.1fr) minmax(220px, 0fr) auto; gap: 10px; }
+.zone-c .asset-section { padding-top: 10px; padding-bottom: 10px; }
+.translation-step { position: relative; display: flex; flex-direction: column; min-height: 0px; }
+.translation-context .context-asset, .translation-decision .decision-asset { flex: 1 1 0%; height: auto; min-height: 88px; }</style><main class="figure" id="figure" style="margin: 0px; box-shadow: none;">
+<h1 class="title">AI-driven predictive modeling for nano-immuno safety</h1>
+<div class="subtitle">Experimental evidence, predictive modeling and translational decision support</div>
+<div class="phase-band" aria-label="Figure workflow phases">
+  <div class="phase-a">Experimental evidence</div>
+  <div class="phase-b">Toxicogenomics + AI</div>
+  <div class="phase-c">Translation &amp; decision support</div>
+</div>
+
+<section class="story">
+<!-- LEFT: EXPERIMENTAL EVIDENCE -->
+<div class="zone zone-a">
+  <div class="zone-title">Preclinical &amp; experimental origin</div>
+  <svg class="svg-wrap" viewBox="0 0 420 590" aria-label="Experimental evidence workflow">
+    <defs>
+      <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#557087"></path></marker>
+      <marker id="arrowGreen" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#78a56d"></path></marker>
+      <marker id="arrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#4c79a8"></path></marker>
+    </defs>
+    <!-- cells / tissues -->
+    <text x="24" y="32" class="label">Biological models</text>
+    <circle cx="70" cy="88" r="34" fill="#dff4ef" stroke="#39a78f" stroke-width="2"></circle><circle cx="70" cy="88" r="13" fill="#8fd8cb"></circle><circle cx="52" cy="75" r="5" fill="#fff"></circle><circle cx="92" cy="68" r="7" fill="#f6c1b4" stroke="#de6c50"></circle><circle cx="101" cy="101" r="9" fill="#d6e7f5" stroke="#4c79a8"></circle>
+    <text x="70" y="143" text-anchor="middle" class="small">cells • organoids • tissue slices</text>
+
+    <!-- nanoparticles -->
+    <text x="210" y="32" class="label">Nanomaterial exposure</text>
+    <g transform="translate(282 86)"><circle r="30" fill="#fff1d4" stroke="#eea43b" stroke-width="2"></circle><circle r="10" fill="#eea43b"></circle><circle cx="0" cy="-38" r="6" fill="#ffd993" stroke="#eea43b"></circle><circle cx="33" cy="-15" r="6" fill="#ffd993" stroke="#eea43b"></circle><circle cx="33" cy="18" r="6" fill="#ffd993" stroke="#eea43b"></circle><circle cx="0" cy="38" r="6" fill="#ffd993" stroke="#eea43b"></circle><circle cx="-33" cy="18" r="6" fill="#ffd993" stroke="#eea43b"></circle><circle cx="-33" cy="-15" r="6" fill="#ffd993" stroke="#eea43b"></circle><path d="M0-30V-38M25-13L33-15M25 14L33 18M0 30V38M-25 14L-33 18M-25-13L-33-15" class="thin"></path></g>
+    <text x="282" y="143" text-anchor="middle" class="small">dose • time • immune context</text>
+
+    <!-- experiment arrow -->
+    <path d="M126 88 C170 88 185 88 217 88" class="arrow"></path>
+
+    <!-- lab bench / extraction -->
+    <rect x="45" y="174" width="330" height="142" rx="11" fill="#fff" stroke="#b8cfdf"></rect>
+    <text x="63" y="199" class="label">Wet-lab RNA workflow</text>
+    <line x1="155" y1="208" x2="155" y2="298" stroke="#d9e3ea"></line><line x1="266" y1="208" x2="266" y2="298" stroke="#d9e3ea"></line>
+    <g transform="translate(83 215) scale(.82)"><path d="M8 0h32M14 0v16L2 55c-3 11 9 16 28 16s31-5 28-16L46 16V0" class="stroke"></path><path d="M8 49h45" class="thin"></path><path d="M11 50c8 10 32 10 40 0" fill="#dcecf8"></path></g>
+    <text x="105" y="295" text-anchor="middle" class="tiny">RNA extraction &amp; QC</text>
+    <g transform="translate(186 216) scale(.82)"><path d="M0 12c14 0 14 12 28 12s14-12 28-12M0 58c14 0 14-12 28-12s14 12 28 12" class="stroke"></path><path d="M5 7v56M51 7v56M8 18h40M8 30h40M8 42h40M8 54h40" class="thin"></path></g>
+    <text x="210" y="295" text-anchor="middle" class="tiny">Library preparation</text>
+    <g transform="translate(294 216) scale(.82)"><rect width="64" height="62" rx="8" fill="#e8f1f8" stroke="#4c79a8" stroke-width="2"></rect><rect x="10" y="10" width="44" height="18" rx="3" fill="#fff" stroke="#4c79a8"></rect><circle cx="17" cy="45" r="4" fill="#39a78f"></circle><circle cx="31" cy="45" r="4" fill="#6f9bb8"></circle><circle cx="45" cy="45" r="4" fill="#4c79a8"></circle></g>
+    <text x="320" y="295" text-anchor="middle" class="tiny">RNA sequencing</text>
+
+    <!-- RNA-seq output -->
+    <path d="M210 318V330" class="arrowBlue"></path>
+    <rect x="54" y="338" width="312" height="112" rx="15" fill="#f9fcfe" stroke="#9cbfd6"></rect>
+    <text x="70" y="361" class="label">Transcriptomic readout</text>
+    <!-- heatmap -->
+    <g transform="translate(76 376)"><rect width="86" height="55" rx="5" fill="#fff" stroke="#a8bbc9"></rect>
+      <rect x="8" y="8" width="12" height="10" fill="#e77861"></rect><rect x="22" y="8" width="12" height="10" fill="#79b8d2"></rect><rect x="36" y="8" width="12" height="10" fill="#efb34f"></rect><rect x="50" y="8" width="12" height="10" fill="#5ca6c3"></rect><rect x="64" y="8" width="12" height="10" fill="#d65f52"></rect>
+      <rect x="8" y="20" width="12" height="10" fill="#66abc6"></rect><rect x="22" y="20" width="12" height="10" fill="#dd735f"></rect><rect x="36" y="20" width="12" height="10" fill="#79b8d2"></rect><rect x="50" y="20" width="12" height="10" fill="#e9a94b"></rect><rect x="64" y="20" width="12" height="10" fill="#74a7d4"></rect>
+      <rect x="8" y="32" width="12" height="10" fill="#e3a052"></rect><rect x="22" y="32" width="12" height="10" fill="#579bbd"></rect><rect x="36" y="32" width="12" height="10" fill="#d86155"></rect><rect x="50" y="32" width="12" height="10" fill="#82bfd6"></rect><rect x="64" y="32" width="12" height="10" fill="#e9a54a"></rect></g>
+    <!-- volcano -->
+    <g transform="translate(198 378)"><line x1="0" y1="50" x2="84" y2="50" class="thin"></line><line x1="42" y1="0" x2="42" y2="50" class="thin"></line>
+      <circle cx="17" cy="14" r="3" fill="#de6c50"></circle><circle cx="22" cy="23" r="2.5" fill="#de6c50"></circle><circle cx="29" cy="31" r="2" fill="#de6c50"></circle><circle cx="59" cy="13" r="3" fill="#4c79a8"></circle><circle cx="64" cy="22" r="2.5" fill="#4c79a8"></circle><circle cx="70" cy="30" r="2" fill="#4c79a8"></circle></g>
+    <text x="297" y="392" class="tiny">expression</text><text x="297" y="406" class="tiny">signatures</text><text x="297" y="420" class="tiny">pathways</text><text x="297" y="434" class="tiny">dose response</text>
+
+    <rect x="54" y="466" width="312" height="54" rx="9" fill="#edf6fb" stroke="#9cbfd6"></rect>
+    <text x="210" y="489" text-anchor="middle" class="label">Experimental data outputs</text>
+    <text x="210" y="507" text-anchor="middle" class="small">traceable samples • exposure metadata • endpoints</text>
+  </svg>
+  <div class="asset-panel" aria-label="Experimental evidence workflow">
+    <div class="asset-grid-2 origin-stage">
+      <div class="asset-item"><svg class="asset-img" role="img" aria-label="Cells, organoid and tissue-slice models" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" aria-labelledby="t d">
+  <title id="t">Biological models</title><desc id="d">Cells, organoid and tissue slice represented in a unified scientific line style.</desc>
+  <g fill="none" stroke="#335f82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="47" cy="62" r="26" fill="#eef6f8"></circle><circle cx="47" cy="62" r="9" fill="#79b8b1" stroke="none"></circle>
+    <circle cx="98" cy="62" r="30" fill="#f5faf8"></circle><path d="M78 61c8-18 30-21 41-6 10 15-1 35-19 36-18 1-31-16-22-30Z" fill="#cde5dc"></path>
+    <rect x="153" y="38" width="58" height="48" rx="8" fill="#f7fafc"></rect><path d="M162 51c12 7 28-8 40 0M162 63c12 7 28-8 40 0M162 75c12 7 28-8 40 0"></path>
+  </g>
+</svg><div class="asset-label">Biological models</div><div class="asset-note">Cells • organoids • tissue slices</div></div>
+      <div class="asset-item"><svg class="asset-img" role="img" aria-label="Nanomaterial exposure" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 115" aria-labelledby="t d">
+  <title id="t">Nanomaterial exposure</title><desc id="d">Nanoparticle exposure with dose, time and biological context.</desc>
+  <defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#4c79a8"></path></marker></defs>
+  <g fill="none" stroke="#335f82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="63" r="25" fill="#eef6f8"></circle><circle cx="64" cy="63" r="8" fill="#79b8b1" stroke="none"></circle>
+    <path d="M94 63h35" marker-end="url(#a)"></path>
+    <circle cx="169" cy="63" r="27" fill="#f4f8f5"></circle><circle cx="169" cy="63" r="8" fill="#6f9d78" stroke="none"></circle>
+    <g fill="#fff" stroke="#6f9d78" stroke-width="2"><circle cx="169" cy="28" r="5"></circle><circle cx="199" cy="45" r="5"></circle><circle cx="199" cy="80" r="5"></circle><circle cx="169" cy="98" r="5"></circle><circle cx="139" cy="80" r="5"></circle><circle cx="139" cy="45" r="5"></circle></g>
+  </g>
+</svg><div class="asset-label">Nanomaterial exposure</div><div class="asset-note">Dose • time • immune context</div></div>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-section workflow-section">
+      <div class="asset-heading">Wet-lab RNA workflow</div>
+      <div class="asset-grid-3">
+        <div class="asset-item"><svg class="asset-img" role="img" aria-label="RNA extraction and quality control" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 128" aria-labelledby="t d">
+  <title id="t">RNA extraction and quality control</title><desc id="d">Laboratory flask, RNA strand and quality-control check.</desc>
+  <g fill="none" stroke="#335f82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 25h34M50 25v25L34 99c-4 13 9 20 33 20s37-7 33-20L84 50V25"></path>
+    <path d="M41 91h52c-8 18-44 18-52 0Z" fill="#dcebf2" stroke="none"></path>
+    <path d="M111 48c8-12 18 12 26 0s18 12 26 0M111 76c8-12 18 12 26 0s18 12 26 0"></path>
+    <path d="m123 108 8 8 17-20" stroke="#6f9d78" stroke-width="4"></path>
+  </g>
+</svg><div class="asset-label">RNA extraction &amp; QC</div><div class="asset-note"></div></div>
+        <div class="asset-item"><svg class="asset-img" role="img" aria-label="Library preparation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 115" aria-labelledby="t d">
+  <title id="t">RNA-sequencing library preparation</title><desc id="d">RNA fragments converted into adapter-ligated sequencing library fragments.</desc>
+  <defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#4c79a8"></path></marker></defs>
+  <g fill="none" stroke="#335f82" stroke-width="3" stroke-linecap="round">
+    <path d="M20 47c9-12 20 12 29 0s20 12 29 0M20 76c9-12 20 12 29 0s20 12 29 0"></path>
+    <path d="M87 62h24" marker-end="url(#a)"></path>
+    <g><path d="M124 35h35"></path><path d="M124 53h27"></path><path d="M124 71h38"></path><path d="M124 89h30"></path></g>
+    <g stroke="#6f9d78" stroke-width="5"><path d="M121 35h8M154 35h8M121 53h8M146 53h8M121 71h8M157 71h8M121 89h8M149 89h8"></path></g>
+  </g>
+</svg><div class="asset-label">Library preparation</div><div class="asset-note"></div></div>
+        <div class="asset-item"><svg class="asset-img" role="img" aria-label="RNA-sequencing instrument" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 125" aria-labelledby="t d">
+  <title id="t">RNA sequencing</title><desc id="d">Benchtop next-generation sequencing instrument in a restrained scientific style.</desc>
+  <g stroke="#335f82" stroke-width="3" stroke-linejoin="round">
+    <rect x="38" y="20" width="104" height="96" rx="13" fill="#edf5f9"></rect>
+    <rect x="52" y="35" width="76" height="34" rx="5" fill="#fff"></rect>
+    <path d="M62 52h56" fill="none" stroke="#9bb6c9" stroke-width="2"></path>
+    <rect x="54" y="82" width="45" height="18" rx="4" fill="#fff"></rect>
+    <circle cx="118" cy="91" r="8" fill="#6f9d78" stroke="none"></circle>
+  </g>
+</svg><div class="asset-label">RNA sequencing</div><div class="asset-note"></div></div>
+      </div>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-section transcriptomic-section">
+      <div class="asset-heading">Transcriptomic readout</div>
+      <div class="transcriptomic-graphics">
+        <svg class="transcriptomic-graphic" role="img" aria-label="Transcriptomic heat map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115 125">
+          <title>Transcriptomic outputs</title><desc>Gene-expression heat map.</desc>
+          <g stroke="#335f82" stroke-width="2" stroke-linejoin="round"><rect x="16" y="22" width="92" height="84" rx="7" fill="#fff"></rect><g stroke="none"><path fill="#4c79a8" d="M27 34h16v14H27zM65 34h16v14H65zM46 52h16v14H46zM84 52h13v14H84zM27 70h16v14H27zM65 70h16v14H65z"></path><path fill="#8cb8b0" d="M46 34h16v14H46zM84 34h13v14H84zM27 52h16v14H27zM65 52h16v14H65zM46 70h16v14H46zM84 70h13v14H84z"></path></g></g>
+        </svg>
+        <svg class="transcriptomic-graphic" role="img" aria-label="Differential-expression signature plot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115 125">
+          <title>Expression signatures</title><desc>Differential-expression signature plot.</desc>
+          <g stroke="#335f82" stroke-width="2" stroke-linejoin="round"><path d="M11 103h78M50 30v73" fill="none" stroke="#9bb1c2"></path><g fill="#4c79a8" stroke="none"><circle cx="24" cy="54" r="4"></circle><circle cx="30" cy="67" r="3"></circle><circle cx="36" cy="78" r="2.5"></circle><circle cx="73" cy="53" r="4"></circle><circle cx="68" cy="67" r="3"></circle><circle cx="62" cy="79" r="2.5"></circle></g></g>
+        </svg>
+      </div>
+      <div class="context-labels"><div><div class="asset-label">Transcriptomic outputs</div><div class="asset-note">Gene expression profiles</div></div><div><div class="asset-label">Expression signatures</div><div class="asset-note">Pathways • dose–response</div></div></div>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-output"><strong>Experimental data outputs</strong><span>Traceable samples • exposure metadata • endpoints</span></div>
+  </div>
+</div>
+
+<!-- CENTER: TOXICOGENOMICS + AI -->
+<div class="zone zone-b">
+  <div class="zone-title">Integrated data &amp; predictive modeling</div>
+  <svg class="svg-wrap" viewBox="0 0 540 590" aria-label="AI toxicogenomics workflow">
+    <defs>
+      <marker id="arrow2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#557087"></path></marker>
+      <marker id="arrow2g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#78a56d"></path></marker>
+    </defs>
+    <!-- data layer -->
+    <text x="20" y="30" class="label">Data layer</text>
+    <g transform="translate(20 46)"><rect width="112" height="82" rx="10" fill="#fff" stroke="#b6c8d6"></rect><text x="56" y="19" text-anchor="middle" class="small">RNA-seq</text><path d="M15 60c12-30 22 5 34-26s22 8 34-18 16 9 20 20" fill="none" stroke="#4c79a8" stroke-width="2"></path><line x1="12" y1="66" x2="100" y2="66" class="thin"></line></g>
+    <g transform="translate(144 46)"><rect width="112" height="82" rx="10" fill="#fff" stroke="#b6c8d6"></rect><text x="56" y="19" text-anchor="middle" class="small">multi-omics</text><circle cx="35" cy="47" r="16" fill="#dff4ef" stroke="#39a78f"></circle><circle cx="68" cy="47" r="16" fill="#eee8fa" stroke="#7862ad"></circle><circle cx="52" cy="58" r="16" fill="#fff1d4" stroke="#eea43b"></circle></g>
+    <g transform="translate(268 46)"><rect width="112" height="82" rx="10" fill="#fff" stroke="#b6c8d6"></rect><text x="56" y="19" text-anchor="middle" class="small">NP descriptors</text><circle cx="56" cy="51" r="18" fill="#fff1d4" stroke="#eea43b"></circle><circle cx="56" cy="51" r="6" fill="#eea43b"></circle><circle cx="56" cy="27" r="4" fill="#ffd993"></circle><circle cx="77" cy="40" r="4" fill="#ffd993"></circle><circle cx="77" cy="63" r="4" fill="#ffd993"></circle><circle cx="35" cy="40" r="4" fill="#ffd993"></circle><circle cx="35" cy="63" r="4" fill="#ffd993"></circle></g>
+    <g transform="translate(392 46)"><rect width="126" height="82" rx="10" fill="#fff" stroke="#b6c8d6"></rect><text x="63" y="19" text-anchor="middle" class="small">dose + phenotype</text><path d="M14 66C35 28 55 30 70 53s26 10 42-22" fill="none" stroke="#de6c50" stroke-width="2"></path><line x1="12" y1="66" x2="114" y2="66" class="thin"></line></g>
+    <path d="M270 134V160" stroke="#557087" stroke-width="2.2" marker-end="url(#arrow2)"></path>
+
+    <!-- harmonization -->
+    <rect x="72" y="170" width="396" height="58" rx="13" fill="#e7f5f2" stroke="#39a78f" stroke-width="1.8"></rect>
+    <text x="270" y="194" text-anchor="middle" class="label">Data harmonization &amp; quality control</text>
+    <text x="270" y="212" text-anchor="middle" class="tiny">provenance • preprocessing • normalization • endpoints</text>
+    <path d="M270 232V254" stroke="#557087" stroke-width="2.2" marker-end="url(#arrow2)"></path>
+
+    <!-- toxicogenomics ring around AI -->
+    <rect x="62" y="264" width="416" height="202" rx="14" fill="#fff" stroke="#b9cad7" stroke-width="1.5"></rect>
+    <text x="82" y="287" class="label">Toxicogenomic feature generation</text>
+    <text x="82" y="305" class="tiny">signatures • enrichment • BMD / dose-response • AOP mapping</text>
+
+    <!-- AI chip -->
+    <g transform="translate(216 337)"><rect width="108" height="78" rx="12" fill="#29466f" stroke="#4c79a8" stroke-width="3"></rect>
+      <rect x="19" y="15" width="70" height="46" rx="8" fill="#416b9e" stroke="#a8bfd4"></rect>
+      <text x="54" y="45" text-anchor="middle" style="font-size:21px;font-weight:900;fill:white">AI</text>
+      <g stroke="#4c79a8" stroke-width="2.4"><line x1="-11" y1="16" x2="0" y2="16"></line><line x1="-11" y1="38" x2="0" y2="38"></line><line x1="-11" y1="60" x2="0" y2="60"></line><line x1="108" y1="16" x2="119" y2="16"></line><line x1="108" y1="38" x2="119" y2="38"></line><line x1="108" y1="60" x2="119" y2="60"></line></g></g>
+
+    <!-- surrounding concepts -->
+    <rect x="84" y="328" width="104" height="48" rx="9" fill="#edf6fb" stroke="#4c79a8"></rect><text x="136" y="349" text-anchor="middle" class="small">QSAR / ML</text><text x="136" y="365" text-anchor="middle" class="tiny">models</text>
+    <rect x="352" y="328" width="104" height="48" rx="9" fill="#f3f7fa" stroke="#6f9d78"></rect><text x="404" y="349" text-anchor="middle" class="small">Multimodal</text><text x="404" y="365" text-anchor="middle" class="tiny">integration</text>
+    <rect x="84" y="397" width="104" height="48" rx="9" fill="#f3f7fa" stroke="#6f9d78"></rect><text x="136" y="418" text-anchor="middle" class="small">BMD /</text><text x="136" y="434" text-anchor="middle" class="tiny">dose–response</text>
+    <rect x="352" y="397" width="104" height="48" rx="9" fill="#eef6ec" stroke="#6f9d78"></rect><text x="404" y="418" text-anchor="middle" class="small">Pathways /</text><text x="404" y="434" text-anchor="middle" class="tiny">AOP links</text>
+    <path d="M190 352H209" class="stroke" marker-end="url(#arrow2)"></path><path d="M331 352H348" class="stroke" marker-end="url(#arrow2)"></path><path d="M190 421L211 404" class="stroke" marker-end="url(#arrow2)"></path><path d="M350 421L329 404" class="stroke" marker-end="url(#arrow2)"></path>
+
+    <!-- validation -->
+    <path d="M270 468V493" stroke="#557087" stroke-width="2.2" marker-end="url(#arrow2)"></path>
+    <rect x="92" y="501" width="356" height="61" rx="10" fill="#f3f7fa" stroke="#6f9d78" stroke-width="1.5"></rect>
+    <text x="270" y="530" text-anchor="middle" class="label">Validation, applicability &amp; uncertainty</text>
+    <text x="270" y="550" text-anchor="middle" class="tiny">cross-validation • external evaluation • applicability domain • uncertainty</text>
+  </svg>
+  <div class="asset-panel" aria-label="AI toxicogenomics workflow">
+    <div class="data-layer-stage">
+      <div class="asset-heading">Data layer</div>
+      <div class="asset-grid-4">
+        <div class="asset-section"><div class="asset-label">RNA-seq</div></div>
+        <div class="asset-section"><div class="asset-label">Multi-omics</div></div>
+        <div class="asset-section"><div class="asset-label">NP descriptors</div></div>
+        <div class="asset-section"><div class="asset-label">Dose + phenotype</div></div>
+      </div>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-output harmonization-step"><strong>Data harmonization &amp; quality control</strong><span>Provenance • preprocessing • normalization • endpoints</span><svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+    <div class="asset-section feature-generation-section">
+      <div class="asset-heading">Toxicogenomic feature generation</div>
+      <div class="asset-note">Signatures • enrichment • BMD / dose–response • AOP mapping</div>
+      <svg class="ai-asset" role="img" aria-label="Four labeled evidence modules presented as speech bubbles pointing toward an AI model" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" aria-labelledby="t d">
+  <title id="t">AI-enabled toxicogenomic integration</title><desc id="d">Four labeled speech-bubble modules point toward a central AI model.</desc>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g fill="#f7fafc" stroke="#8eabbf" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M34 32h90a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10h-11l25 20-9-20H34a10 10 0 0 1-10-10V42a10 10 0 0 1 10-10Z"></path>
+      <path d="M276 32h90a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10h-95l-9 20 25-20h-11a10 10 0 0 1-10-10V42a10 10 0 0 1 10-10Z"></path>
+      <path d="M34 170h79l25-20-9 20h-5a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10v-38a10 10 0 0 1 10-10Z"></path>
+      <path d="M276 170h-5l-9-20 25 20h79a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10h-90a10 10 0 0 1-10-10v-38a10 10 0 0 1 10-10Z"></path>
+    </g>
+    <g fill="#183153" font-size="13"><text x="79" y="56">QSAR / ML</text><text x="79" y="75">models</text><text x="321" y="56">Multimodal</text><text x="321" y="75">integration</text><text x="79" y="194">BMD /</text><text x="79" y="213">dose–response</text><text x="321" y="194">Pathways /</text><text x="321" y="213">AOP links</text></g>
+    <svg x="138" y="77" width="124" height="124" viewBox="0 0 320 320" aria-label="Detailed AI computer chip">
+      <defs><linearGradient id="chipPackage" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#365d89"></stop><stop offset="1" stop-color="#243f66"></stop></linearGradient><linearGradient id="chipCore" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#547eae"></stop><stop offset="1" stop-color="#3d6595"></stop></linearGradient></defs>
+      <g fill="none" stroke="#4c79a8" stroke-width="7" stroke-linecap="round"><path d="M70 18v38M100 18v38M130 18v38M160 18v38M190 18v38M220 18v38M250 18v38M70 264v38M100 264v38M130 264v38M160 264v38M190 264v38M220 264v38M250 264v38"></path><path d="M18 70h38M18 100h38M18 130h38M18 160h38M18 190h38M18 220h38M18 250h38M264 70h38M264 100h38M264 130h38M264 160h38M264 190h38M264 220h38M264 250h38"></path></g>
+      <rect x="50" y="50" width="220" height="220" rx="42" fill="url(#chipPackage)" stroke="#4c79a8" stroke-width="8"></rect><rect x="68" y="68" width="184" height="184" rx="31" fill="none" stroke="#6689ae" stroke-width="2" opacity=".7"></rect>
+      <g fill="none" stroke="#86a9c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M82 104h26l15 15M82 136h24l17 10M82 184h24l17-10M82 216h26l15-15M238 104h-26l-15 15M238 136h-24l-17 10M238 184h-24l-17-10M238 216h-26l-15-15"></path><path d="M104 82v20l15 17M136 82v22l10 19M184 82v22l-10 19M216 82v20l-15 17M104 238v-20l15-17M136 238v-22l10-19M184 238v-22l-10-19M216 238v-20l-15-17"></path></g>
+      <g fill="#9fc0d2"><circle cx="82" cy="104" r="4"></circle><circle cx="82" cy="136" r="4"></circle><circle cx="82" cy="184" r="4"></circle><circle cx="82" cy="216" r="4"></circle><circle cx="238" cy="104" r="4"></circle><circle cx="238" cy="136" r="4"></circle><circle cx="238" cy="184" r="4"></circle><circle cx="238" cy="216" r="4"></circle><circle cx="104" cy="82" r="4"></circle><circle cx="136" cy="82" r="4"></circle><circle cx="184" cy="82" r="4"></circle><circle cx="216" cy="82" r="4"></circle><circle cx="104" cy="238" r="4"></circle><circle cx="136" cy="238" r="4"></circle><circle cx="184" cy="238" r="4"></circle><circle cx="216" cy="238" r="4"></circle></g>
+      <rect x="110" y="110" width="100" height="100" rx="22" fill="url(#chipCore)" stroke="#a8c3d6" stroke-width="5"></rect><rect x="120" y="120" width="80" height="80" rx="15" fill="none" stroke="#6f94bb" stroke-width="2"></rect><g fill="#86a9c4" opacity=".8"><circle cx="126" cy="126" r="3"></circle><circle cx="194" cy="126" r="3"></circle><circle cx="126" cy="194" r="3"></circle><circle cx="194" cy="194" r="3"></circle></g><text x="160" y="181" fill="#fff" font-size="61" font-weight="700">AI</text><g fill="#6f9d78" stroke="#dbe9e0" stroke-width="2"><circle cx="78" cy="78" r="6"></circle><circle cx="242" cy="78" r="6"></circle><circle cx="78" cy="242" r="6"></circle><circle cx="242" cy="242" r="6"></circle></g>
+    </svg>
+  </g>
+</svg>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-output"><strong>Validation, applicability &amp; uncertainty</strong><span>Cross-validation • external evaluation • applicability domain • uncertainty</span></div>
+  </div>
+</div>
+
+<!-- RIGHT: TRANSLATION -->
+<div class="zone zone-c">
+  <div class="zone-title">Mechanistic translation</div>
+  <svg class="svg-wrap" viewBox="0 0 390 590" aria-label="Translation and decision support">
+    <defs>
+      <marker id="arrow3" markerWidth="7" markerHeight="7" refX="5.8" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#4c79a8"></path></marker>
+    </defs>
+
+    <!-- causal interpretation chain -->
+    <text x="24" y="32" class="label">Mechanistic interpretation</text>
+    <g transform="translate(24 55)">
+      <rect x="0" y="0" width="100" height="58" rx="8" fill="#fff" stroke="#9fb8cb" stroke-width="1.4"></rect>
+      <circle cx="50" cy="18" r="7" fill="#4c79a8"></circle><text x="50" y="42" text-anchor="middle" class="small">Pathway signal</text>
+      <path d="M106 29H126" stroke="#4c79a8" stroke-width="2" marker-end="url(#arrow3)"></path>
+      <rect x="132" y="0" width="100" height="58" rx="8" fill="#fff" stroke="#9fb8cb" stroke-width="1.4"></rect>
+      <path d="M163 15h38M163 22h28M163 29h34" stroke="#4c79a8" stroke-width="2" stroke-linecap="round"></path><text x="182" y="42" text-anchor="middle" class="small">Mechanism</text>
+      <path d="M238 29H258" stroke="#4c79a8" stroke-width="2" marker-end="url(#arrow3)"></path>
+      <rect x="264" y="0" width="100" height="58" rx="8" fill="#fff" stroke="#9fb8cb" stroke-width="1.4"></rect>
+      <path d="M294 28l12 10 26-25" fill="none" stroke="#75a76d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><text x="314" y="48" text-anchor="middle" class="small">Safety endpoint</text>
+    </g>
+    <text x="195" y="135" text-anchor="middle" class="small">Evidence-linked interpretation</text>
+
+    <!-- contextual modifiers -->
+    <path d="M195 150V171" stroke="#4c79a8" stroke-width="2" marker-end="url(#arrow3)"></path>
+    <rect x="35" y="180" width="320" height="132" rx="10" fill="#fff" stroke="#a9c8a4" stroke-width="1.4"></rect>
+    <text x="195" y="204" text-anchor="middle" class="label">Biological and translational context</text>
+    <line x1="195" y1="218" x2="195" y2="292" stroke="#d6e0e7" stroke-width="1"></line>
+    <g transform="translate(58 225)">
+      <path d="M0 18h102" stroke="#4c79a8" stroke-width="2"></path><circle cx="15" cy="18" r="6" fill="#75a76d"></circle><circle cx="39" cy="18" r="6" fill="#9bc394"></circle><circle cx="64" cy="18" r="6" fill="#75a76d"></circle><circle cx="88" cy="18" r="6" fill="#9bc394"></circle>
+      <text x="51" y="50" text-anchor="middle" class="small">Barrier/tissue context</text><text x="51" y="68" text-anchor="middle" class="tiny">Exposure and transport</text>
+    </g>
+    <g transform="translate(218 220)">
+      <circle cx="57" cy="25" r="22" fill="#eef6ec" stroke="#75a76d" stroke-width="1.4"></circle><circle cx="57" cy="25" r="7" fill="#75a76d"></circle><circle cx="43" cy="17" r="4" fill="#4c79a8"></circle><circle cx="70" cy="15" r="4" fill="#4c79a8"></circle><circle cx="71" cy="36" r="4" fill="#4c79a8"></circle>
+      <text x="57" y="62" text-anchor="middle" class="small">Immune context</text><text x="57" y="80" text-anchor="middle" class="tiny">Cellular response</text>
+    </g>
+
+    <!-- decision outputs -->
+    <path d="M195 316V333" stroke="#4c79a8" stroke-width="2" marker-end="url(#arrow3)"></path>
+    <rect x="24" y="344" width="342" height="151" rx="10" fill="#fff" stroke="#a9c8a4" stroke-width="1.4"></rect>
+    <text x="42" y="369" class="label">Decision support</text>
+    <g transform="translate(42 386)">
+      <circle cx="42" cy="23" r="18" fill="#edf6fb" stroke="#4c79a8"></circle><path d="M31 29l9-9 7 5 9-13" fill="none" stroke="#4c79a8" stroke-width="2.4"></path><text x="42" y="58" text-anchor="middle" class="small">Risk</text><text x="42" y="73" text-anchor="middle" class="small">assessment</text>
+      <line x1="91" y1="2" x2="91" y2="80" stroke="#d6e0e7"></line>
+      <circle cx="153" cy="23" r="18" fill="#eef6ec" stroke="#75a76d"></circle><circle cx="153" cy="23" r="6" fill="#75a76d"></circle><text x="153" y="58" text-anchor="middle" class="small">Safer material</text><text x="153" y="73" text-anchor="middle" class="small">design</text>
+      <line x1="214" y1="2" x2="214" y2="80" stroke="#d6e0e7"></line>
+      <circle cx="273" cy="23" r="18" fill="#edf6fb" stroke="#4c79a8"></circle><path d="M264 23h18M276 17l6 6-6 6" fill="none" stroke="#4c79a8" stroke-width="2"></path><text x="273" y="58" text-anchor="middle" class="small">Therapy</text><text x="273" y="73" text-anchor="middle" class="small">optimization</text>
+    </g>
+    <text x="195" y="479" text-anchor="middle" class="tiny">Validated predictions inform risk, design and experimental choices</text>
+  </svg>
+  <div class="asset-panel" aria-label="Mechanistic translation and decision support">
+    <div class="asset-section translation-step interpretation-step">
+      <div class="asset-heading">Mechanistic interpretation</div>
+      <div class="asset-flow"><div class="step">Pathway signal</div><div class="flow-arrow">→</div><div class="step">Mechanism</div><div class="flow-arrow">→</div><div class="step">Safety endpoint</div></div>
+      <div class="asset-note" style="margin-top:7px">Evidence-linked interpretation</div>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-section translation-step translation-context">
+      <div class="asset-heading">Biological and translational context</div>
+      <svg class="context-asset" role="img" aria-label="Tissue-barrier and immune-context graphics" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 115" aria-labelledby="t d">
+  <title id="t">Biological and translational context</title><desc id="d">Graph-only representation of tissue barrier and immune cellular context.</desc>
+  <g transform="translate(28 25)"><path d="M0 30h108" stroke="#4c79a8" stroke-width="3"></path><g fill="#79a982"><circle cx="14" cy="30" r="8"></circle><circle cx="41" cy="30" r="8"></circle><circle cx="68" cy="30" r="8"></circle><circle cx="95" cy="30" r="8"></circle></g></g>
+  <circle cx="247" cy="55" r="42" fill="#eef6ec" stroke="#6f9d78" stroke-width="3"></circle><circle cx="247" cy="55" r="12" fill="#79a982"></circle><g fill="#4c79a8"><circle cx="224" cy="40" r="6"></circle><circle cx="269" cy="37" r="6"></circle><circle cx="271" cy="74" r="6"></circle></g>
+</svg>
+      <div class="context-labels"><div><div class="asset-label">Barrier/tissue context</div><div class="asset-note">Exposure and transport</div></div><div><div class="asset-label">Immune context</div><div class="asset-note">Cellular response</div></div></div>
+      <svg class="flow-chevron-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M3 3 20 16 37 3" fill="none" stroke="#5f96b4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="asset-section translation-step translation-decision">
+      <div class="asset-heading">Decision support</div>
+      <svg class="decision-asset" role="img" aria-label="Risk, safer-design and therapy-optimization icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 115" aria-labelledby="t d">
+  <title id="t">Decision-support outputs</title><desc id="d">Graph-only icons for risk assessment, safer material design and therapy optimization.</desc>
+  <g fill="#edf6fb" stroke="#4c79a8" stroke-width="2.5"><circle cx="70" cy="56" r="31"></circle><circle cx="195" cy="56" r="31" fill="#eef6ec" stroke="#6f9d78"></circle><circle cx="320" cy="56" r="31"></circle></g>
+  <path d="M50 68 65 51l12 9 16-25" fill="none" stroke="#4c79a8" stroke-width="4"></path><circle cx="195" cy="56" r="10" fill="#6f9d78"></circle><path d="M303 56h34m-11-11 11 11-11 11" fill="none" stroke="#4c79a8" stroke-width="4"></path>
+</svg>
+      <div class="decision-labels"><div><div class="asset-label">Risk assessment</div><div class="asset-note"></div></div><div><div class="asset-label">Safer material design</div><div class="asset-note"></div></div><div><div class="asset-label">Therapy optimization</div><div class="asset-note"></div></div></div>
+    </div>
+    <div class="asset-note">Validated predictions inform risk, design and experimental choices</div>
+  </div>
+</div>
+
+<!-- cross-zone connectors -->
+<svg style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" viewBox="0 0 1360 650" preserveAspectRatio="none" aria-hidden="true">
+  <!-- Aligned border openings: white masks remove the panel walls without visible connector outlines. -->
+  <path d="M422 348L434 354L422 360Z" fill="#98a7b3"></path>
+  <path d="M978 348L990 354L978 360Z" fill="#98a7b3"></path>
+</svg>
+</section>
+
+<section class="feedback" aria-label="Iterative learning loop">
+  <svg class="feedback-loop-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 145" role="img" aria-labelledby="loop-title loop-desc">
+    <title id="loop-title">Iterative learning loop</title><desc id="loop-desc">A compact continuous blue loop links model validation, experimental refinement and model retraining, then returns validation feedback to the first stage.</desc>
+    <defs><marker id="loopArrow" markerUnits="userSpaceOnUse" markerWidth="25" markerHeight="25" refX="15" refY="12.5" orient="auto"><path d="M0 0 25 12.5 0 25Z" fill="#d2e6ce"></path></marker></defs>
+    <rect x="4" y="4" width="1392" height="137" rx="18" fill="#f8fbfd" stroke="#c7d5df" stroke-width="2"></rect>
+    <text x="42" y="50" fill="#7b8790" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Iterative learning loop</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#6f806f" text-anchor="middle">
+      <path d="M328 20H607L635 42 607 64H328a11 11 0 0 1-11-11V31a11 11 0 0 1 11-11Z" fill="#e8f4e5"></path><text x="455" y="48">Model validation</text>
+      <path d="M640 20H932L960 42 932 64H640L668 42Z" fill="#e8f4e5"></path><text x="800" y="48">Experimental refinement</text>
+      <path d="M965 20h309a11 11 0 0 1 11 11v22a11 11 0 0 1-11 11H965l28-22Z" fill="#e8f4e5"></path><text x="1132" y="48">Model retraining</text>
+    </g>
+    <path d="M1285 64v18a30 30 0 0 1-30 30H345a30 30 0 0 1-30-30V74" fill="none" stroke="#d2e6ce" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#loopArrow)"></path>
+    <text x="800" y="99" text-anchor="middle" fill="#899889" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing=".4">VALIDATION FEEDBACK</text>
+  </svg>
+</section>
+<div class="footer">Conceptual workflow; studies may use a fit-for-purpose subset of models, data modalities and analyses.</div>
+</main></div></foreignObject></svg>
