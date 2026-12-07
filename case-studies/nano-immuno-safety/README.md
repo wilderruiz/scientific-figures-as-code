@@ -1,8 +1,8 @@
 # Figure 4 — AI-driven predictive modeling for nano-immuno safety
 
-**Case study:** An editable, code-built scientific illustration from a peer-reviewed, open-access research article.
+**Case study and reusable starting point:** An editable, code-built scientific illustration from a peer-reviewed, open-access research article. Researchers can supply this HTML source and their own scientific sketch to an AI coding assistant, adapt the visual content and reuse the existing export controls without rebuilding them.
 
-**[▶ View the live interactive figure](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html)** · **[Inspect the HTML source](figure4-publication.html)** · **[Open the original SVG export](figure4-publication.svg)** · **[Read the publication](https://doi.org/10.1016/j.mtbio.2026.103854)**
+**[▶ View the live interactive figure](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html)** · **[Adapt your own sketch with AI](../../docs/adapt-your-sketch-with-ai.md)** · **[Inspect the HTML source](figure4-publication.html)** · **[Open the original SVG export](figure4-publication.svg)** · **[Read the publication](https://doi.org/10.1016/j.mtbio.2026.103854)**
 
 ## What is this figure?
 
@@ -34,15 +34,22 @@ This case study documents **how the figure was implemented**, without asserting 
 
 The paper describes initial AI assistance for refining and validating R code during figure development, followed by a programmatic HTML5/CSS/SVG/JavaScript implementation and manual graphical refinement. **No AI-generated imagery was included in the final published figure.**
 
-## Open and experiment
+## Adapt the existing figure to your own sketch
 
-1. [Open the live Figure 4](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html) to try the browser-rendered illustration and its export buttons. Download `figure4-publication.html` from GitHub (select **Raw**, then save the file) to experiment locally.
-2. Open the downloaded `.html` file in a modern desktop browser.
-3. Study the HTML, CSS, SVG and JavaScript in a code editor.
-4. Change a label, colour, shape or workflow component; save and refresh the browser to inspect the result.
-5. Try the built-in export controls. Verify dimensions, fonts, layout and scientific accuracy before using any export in a manuscript.
+The original HTML is not just a picture: it is a **source template with editable HTML/CSS/SVG graphics and an existing export system**.
 
-The visual design is editable because its geometry, styling and content are represented as code. It is **not** an automated scientific-discovery system, an AI image generator, or a validated predictive toxicology model.
+1. **Download** [`figure4-publication.html`](figure4-publication.html) (GitHub **Raw → Save as**), and keep an unmodified copy.
+2. **Prepare your own scientific sketch**, whether hand-drawn or digital. Check its labels, arrows and scientific relationships.
+3. **Provide the AI assistant both the HTML source and your sketch.** Ask it to modify the illustration—panels, icons, arrows, labels and layout—rather than construct a figure from scratch.
+4. **Explicitly preserve the already-working export features.** Tell AI **not to modify** the toolbar, SVG/PNG/PDF buttons, `id="figure"`, `exportSVG()`, `exportPNG()`, the native SVG and PNG export helpers, or the browser print action. There is no need to regenerate those functions.
+5. **Open the adapted HTML** in a desktop browser and inspect it. Make sure all new artwork is inside the `#figure` element and that text, SVG shapes and panels render correctly.
+6. **Use the existing export buttons:** **SVG (vector)**, **PNG (600 dpi)** and **PDF (vector)** (browser print / Save as PDF). Inspect the generated files before submission.
+
+The export system was written for the original figure structure, so a major redesign can still break compatibility even if the functions remain unchanged. Check the exported output after every substantial change.
+
+**[Full tutorial and copy/paste AI prompt →](../../docs/adapt-your-sketch-with-ai.md)**
+
+The repository provides reusable visual components and software infrastructure; the scientist remains responsible for correctness and publication standards. This figure is a conceptual illustration, **not** an experimentally validated predictive toxicology model.
 
 ## Publication and credit
 
