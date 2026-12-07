@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Scientific Figures as Code: explore a published, editable scientific illustration built with HTML, CSS, SVG and JavaScript.">
+<title>Scientific Figures as Code — Live Figure 4 Showcase</title>
+<style>
+:root{color-scheme:light;--ink:#163049;--muted:#4d6276;--accent:#137f8a;--border:#dce5ed;--bg:#f5f8fb}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:linear-gradient(125deg,#132e48,#245a6d);color:#fff;padding:48px clamp(20px,5vw,80px)}
+.container{max-width:1600px;margin:auto}
+.eyebrow{font-size:.8rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:#addfe2}
+h1{font-size:clamp(2rem,3.9vw,3.3rem);line-height:1.13;max-width:900px;margin:12px 0}
+.lede{max-width:890px;color:#e0ecf1;font-size:1.07rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+a.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:700;border:1px solid #bfd7dd;color:#fff}
+a.btn.primary{background:#fff;color:#15374b;border-color:#fff}
+main{max-width:1600px;margin:auto;padding:32px clamp(14px,3vw,48px) 48px}
+h2{font-size:1.35rem;margin:0 0 8px}
+small,.muted{color:var(--muted)}
+.info{margin:0 0 19px;max-width:1000px}
+.demo{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px #233b500e}
+.demo iframe{width:100%;height:1160px;border:0;display:block}
+.note{margin:14px 0 24px;font-size:.92rem;color:var(--muted)}
+.resources{display:flex;flex-wrap:wrap;gap:16px}
+.resources a{color:#126879;font-weight:650}
+footer{padding:25px clamp(18px,5vw,80px);border-top:1px solid var(--border);font-size:.9rem;color:var(--muted)}
+footer a{color:#126879}
+@media(max-width:900px){header{padding-top:32px;padding-bottom:32px}.demo iframe{height:900px}.lede{font-size:1rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="eyebrow">Open research · Scientific illustration · Figure as code</div>
+    <h1>Scientific Figures as Code</h1>
+    <p class="lede">What if scientific illustrations were as editable as the research code behind them? Explore a real, published figure built with AI-assisted HTML, CSS, SVG and JavaScript—then inspect the source, adapt the design and export vector or raster artwork.</p>
+    <div class="actions">
+      <a class="btn primary" href="./case-studies/nano-immuno-safety/figure4-publication.html">Open live Figure 4 ↗</a>
+      <a class="btn" href="https://github.com/wilderruiz/scientific-figures-as-code/blob/main/case-studies/nano-immuno-safety/figure4-publication.html">View HTML source ↗</a>
+      <a class="btn" href="https://github.com/wilderruiz/scientific-figures-as-code">GitHub repository ↗</a>
+    </div>
+  </div>
+</header>
+<main>
+  <h2>Published Figure 4: AI-driven predictive modeling for nano-immuno safety</h2>
+  <p class="info">This editable conceptual workflow links experiments and RNA sequencing with toxicogenomics, computational modeling, validation and translational decisions. The embedded figure below is the actual HTML implementation, not a screenshot. Its export buttons are in the figure's own toolbar.</p>
+  <section class="demo" aria-label="Interactive demonstration of published Figure 4">
+    <iframe title="Live, editable scientific Figure 4 with export controls" src="./case-studies/nano-immuno-safety/figure4-publication.html" loading="eager"></iframe>
+  </section>
+  <p class="note">For the clearest view of the illustration and its export controls, use <a href="./case-studies/nano-immuno-safety/figure4-publication.html">Open live Figure 4</a>, especially on smaller screens. SVG and PNG export behaviour can vary by browser; check the generated output before publication.</p>
+  <p class="resources">
+    <a href="./case-studies/nano-immuno-safety/README.html">Case-study guide</a>
+    <a href="https://doi.org/10.1016/j.mtbio.2026.103854">Peer-reviewed article ↗</a>
+    <a href="https://github.com/wilderruiz/scientific-figures-as-code/blob/main/README.md">Project documentation ↗</a>
+  </p>
+</main>
+<footer>
+  <div class="container">Created and maintained by Wilder Ruiz · Figure 4 from Rieger et al., <em>Materials Today Bio</em> 41 (2026), 103854 · <a href="https://doi.org/10.1016/j.mtbio.2026.103854">DOI</a>. Scientific content requires independent verification; this is a conceptual figure, not a validated predictive model.</div>
+</footer>
+</body>
+</html>
