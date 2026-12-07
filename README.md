@@ -49,7 +49,13 @@ The figure illustrates how experimental evidence, RNA sequencing, toxicogenomic 
 
 **Why this example matters:** The publication states that the final illustration was implemented programmatically with **HTML5, CSS, SVG and JavaScript**, with manual graphical refinement. It also discloses that AI-assisted tools supported preliminary R-code refinement; **no AI-generated imagery was incorporated into the final figure**.
 
-Wilder Ruiz is credited in the paper for **Writing – original draft** and is among the authors designated as equal contributors. The published CRediT statement does not separately assign authorship of Figure 4's code.
+### The development story: from R to an interactive HTML figure
+
+**The code-first figure workflow was initiated and developed by Wilder Ruiz.** The research collaboration requested a scientific figure—not a software implementation. Ruiz chose to create a programmatic illustration, initially developing it in **R** and then evolving the approach into a self-contained **HTML5, CSS, SVG and JavaScript** figure with editable components and export controls.
+
+Ruiz told collaborator **Cécilia** that he intended to release the underlying code publicly, an initiative beyond the figure requested for the manuscript. This repository fulfils that commitment and shares the approach with other researchers. The [live demonstration](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html) shows the resulting implementation.
+
+**Scientific authorship and software development are different credits:** Ruiz is an equal contributor to the co-authored paper and is credited for **Writing – original draft**. The published CRediT statement does not separately identify Figure 4's programmer; the development account above is provided by the project creator and is supported by the preserved R and HTML project files.
 
 **Explore it:** [Open the live Figure 4 with export controls](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html), [inspect the unchanged HTML source](case-studies/nano-immuno-safety/figure4-publication.html), [view the original SVG export](case-studies/nano-immuno-safety/figure4-publication.svg), or [read the case-study guide](case-studies/nano-immuno-safety/README.md). Original software components are licensed under [MIT](LICENSE); published Figure 4 content remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing and attribution](LICENSING.md).
 
