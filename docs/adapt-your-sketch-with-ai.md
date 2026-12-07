@@ -115,6 +115,8 @@ The [Figure 4 HTML source](../case-studies/nano-immuno-safety/figure4-publicatio
 
 **Important constraint:** The exporter traverses the rendered contents of `#figure`. If an AI assistant changes the document structure so that the diagram sits outside that element, adds unsupported visual technologies, or removes styles relied upon by the renderer, the unchanged exporter might omit or misrender content. For most adaptations, keep the broad structural wrapper and adapt elements **within** it.
 
+**Original metadata remains:** Because the export JavaScript is deliberately left unchanged, its generated SVG title/description and downloaded SVG/PNG filenames still refer to **Figure 4 / nano-immuno safety**. Rename your downloaded files as needed and inspect the SVG metadata before publishing an adapted figure. If your project requires different embedded metadata, treat that as a **separate, intentional change** requiring review—not part of the default AI adaptation prompt.
+
 The checked-in [original SVG illustration](../case-studies/nano-immuno-safety/figure4-publication.svg) contains an embedded XHTML `foreignObject` and may not preview in all SVG viewers. The **SVG (vector) button in the HTML** uses a separate native-vector export process; inspect that resulting file rather than assuming the checked-in SVG and the button-generated export are technically identical.
 
 ## Example use cases
