@@ -14,6 +14,14 @@ This conceptual workflow connects three stages of nano-immuno safety evaluation:
 
 An iterative feedback loop links model validation, experimental refinement and model retraining. The figure is a **conceptual synthesis**, not a claim that one computational system has experimentally validated every stage.
 
+## Development history: a researcher-led initiative
+
+**Figure 4's programmatic development was initiated by Wilder Ruiz.** According to Ruiz's account, his collaborator Cécilia requested a figure for the research manuscript, not source code or a software tool. Rather than producing a conventional static illustration, he began constructing it in **R** and iteratively developed the result into a standalone **HTML5/CSS/SVG/JavaScript** figure with user-accessible export controls.
+
+Ruiz independently told Cécilia he would subsequently make the code public. This repository is the result of that commitment. The original workspace retains an R figure specification (`figure_pipeline/R/01_figure4_spec.R`) and successive HTML iterations culminating in the published v6 implementation. These project files document the technical evolution; the account of who initiated the work and what was requested comes from Ruiz.
+
+This documents the **software implementation**, without claiming sole authorship of the paper's co-authored scientific content or changing the published CRediT roles.
+
 ## Source and provenance
 
 - **Published figure:** Figure 4, page 12, of the article linked below.
