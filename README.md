@@ -6,7 +6,21 @@
 
 **The principle:** *Imagine it. Describe it. Code it. Verify it. Publish it.*
 
-> **Project status — early public release:** The published Figure 4 HTML source and case-study guide are now available below. More examples and tutorials are planned. This is not yet a ready-to-install library or one-click figure generator.
+### Explore the live example
+
+**[▶ Launch the interactive Figure 4 demo](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html)** · **[Visit the visual project homepage](https://wilderruiz.github.io/scientific-figures-as-code/)**
+
+| View | What you get |
+| --- | --- |
+| **[Live figure](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html)** | Full-sized, browser-rendered diagram with **SVG (vector), PNG (600 dpi), and PDF (vector)** export buttons |
+| **[HTML source](case-studies/nano-immuno-safety/figure4-publication.html)** | The complete editable HTML5, CSS, SVG and JavaScript implementation |
+| **[SVG illustration](case-studies/nano-immuno-safety/figure4-publication.svg)** | The vector export used as a development deliverable |
+| **[Case-study guide](case-studies/nano-immuno-safety/README.md)** | Figure provenance, scientific context, instructions and attribution |
+| **[Peer-reviewed article](https://doi.org/10.1016/j.mtbio.2026.103854)** | Published Figure 4, page 12 of *Materials Today Bio* |
+
+> **Preview note:** The SVG export includes XHTML inside an SVG `foreignObject`. Some GitHub previewers or image-processing tools may not display it correctly; use the **live HTML demo** for the most reliable visual and export experience. Export buttons are present in the released source, but individual export formats have not yet been validated across browsers.
+
+> **Project status — early public release:** The published Figure 4 source, vector output, live interactive showcase and case-study guide are available now. Further reusable templates and tutorials are planned. This is not yet a ready-to-install library or one-click figure generator.
 
 ## Why scientific figures as code?
 
@@ -37,7 +51,7 @@ The figure illustrates how experimental evidence, RNA sequencing, toxicogenomic 
 
 Wilder Ruiz is credited in the paper for **Writing – original draft** and is among the authors designated as equal contributors. The published CRediT statement does not separately assign authorship of Figure 4's code.
 
-**Now available:** [Explore the Figure 4 case study and its original HTML source](case-studies/nano-immuno-safety/README.md). The source is published unchanged from the development workspace. A separate downloadable vector-illustration showcase and additional tutorials are planned. Source-code reuse terms are still being finalised.
+**Explore it:** [Open the live Figure 4 with export controls](https://wilderruiz.github.io/scientific-figures-as-code/case-studies/nano-immuno-safety/figure4-publication.html), [inspect the unchanged HTML source](case-studies/nano-immuno-safety/figure4-publication.html), [view the original SVG export](case-studies/nano-immuno-safety/figure4-publication.svg), or [read the case-study guide](case-studies/nano-immuno-safety/README.md). Source-code reuse terms are still being finalised.
 
 ## The workflow
 
